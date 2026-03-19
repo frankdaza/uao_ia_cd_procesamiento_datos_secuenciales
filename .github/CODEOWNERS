@@ -1,0 +1,13 @@
+# CODEOWNERS - Propietarios del repositorio
+#
+# Estos propietarios serán solicitados automáticamente para revisión
+# cuando se abran Pull Requests que modifiquen archivos en el repositorio.
+#
+# Propietarios:
+# - Lady Johana Lara Aldana (ladylara8125@gmail.com)
+# - Juan Manuel Velásquez Terreros (juanchocaliv@gmail.com)
+# - Frank Edward Daza González (frank.daza2@gmail.com)
+#
+# Referencia: https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners
+
+* ladylara8125@gmail.com juanchocaliv@gmail.com frank.daza2@gmail.com
