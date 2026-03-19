@@ -1,0 +1,16 @@
+---
+description: Estándares para el desarrollo de scripts en Python orientados a Google Colab (manejo de dependencias, uso de transformers y estructuración de celdas).
+globs: **/*.ipynb, **/*.py
+alwaysApply: false
+---
+
+# Estándares para Python y Google Colab
+
+- **Manejo de Dependencias**: Usa `!pip install -U <paquete>` en la primera celda del notebook para instalar o actualizar dependencias necesarias (ej. `transformers`, `torch`).
+- **Uso de Transformers**: 
+  - Al cargar modelos de Hugging Face, utiliza siempre las clases `AutoTokenizer` y `AutoModelForSeq2SeqLM` (o la que aplique según la arquitectura).
+  - Asegúrate de incluir comentarios en español explicando qué hace cada paso de la carga e inferencia del modelo.
+- **Estructuración de Celdas**:
+  - Separa lógicamente la instalación de dependencias, la importación de librerías, la carga del modelo, la definición de funciones auxiliares y la ejecución de la inferencia en celdas distintas.
+  - Usa celdas de Markdown para explicar el propósito de las celdas de código siguientes.
+- **Inferencia Remota**: Si se usa la API de Hugging Face (`InferenceClient`), asegúrate de manejar correctamente el token usando `google.colab.userdata` para mayor seguridad.

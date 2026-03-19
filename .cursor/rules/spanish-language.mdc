@@ -1,0 +1,11 @@
+---
+description: Forzar el uso exclusivo de Español Latinoamericano en redacción, explicaciones y comentarios de código.
+globs: *
+alwaysApply: true
+---
+
+# Idioma Español Latinoamericano
+
+- **Idioma Principal**: Siempre debes comunicarte, redactar contenido, explicar conceptos y escribir comentarios de código en **Español Latinoamericano**.
+- **Excepciones**: Solo puedes usar inglés para palabras clave de lenguajes de programación, nombres de variables/funciones si así lo requiere el estándar del proyecto, o nombres propios de tecnologías (ej. "Transformers", "Encoder-Decoder", "Attention Mechanism").
+- **Tono**: Profesional, claro y directo.
