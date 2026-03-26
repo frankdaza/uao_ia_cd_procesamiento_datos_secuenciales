@@ -1,0 +1,15 @@
+# CODEOWNERS
+#
+# Este archivo define a los responsables (code owners) del repositorio.
+# Github usa este archivo para solicitar revisiones automáticamente
+# cuando se abren Pull Requests que modifican archivos específicos.
+#
+# Formato:
+# <patrón> <propietario1> <propietario2> ...
+
+# Propietarios globales (Todos los archivos del repositorio)
+# Integrantes del equipo:
+# - Lady Johana Lara Aldana
+# - Juan Manuel Velasquez Terreros
+# - Frank Edward Daza Gonzales
+* lady.lara@uao.edu.co juan.velnsquez@uao.edu.co frank.daza2@gmail.com
